@@ -1,3 +1,6 @@
+const cors = require('cors');
+app.use(cors());
+
 require('dotenv').config();
 var express = require('express');
 var crypto = require('crypto');
